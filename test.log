@@ -1,0 +1,31 @@
+test_area_float (__main__.CircleTestCase.test_area_float) ... ok
+test_area_positive (__main__.CircleTestCase.test_area_positive) ... ok
+test_area_zero (__main__.CircleTestCase.test_area_zero) ... ok
+test_perimeter_float (__main__.CircleTestCase.test_perimeter_float) ... ok
+test_perimeter_positive (__main__.CircleTestCase.test_perimeter_positive) ... ok
+test_perimeter_zero (__main__.CircleTestCase.test_perimeter_zero) ... ok
+test_area_float (__main__.RectangleTestCase.test_area_float) ... ok
+test_area_positive (__main__.RectangleTestCase.test_area_positive) ... ok
+test_area_square (__main__.RectangleTestCase.test_area_square) ... ok
+test_area_zero (__main__.RectangleTestCase.test_area_zero) ... ok
+test_perimeter_float (__main__.RectangleTestCase.test_perimeter_float) ... ok
+test_perimeter_positive (__main__.RectangleTestCase.test_perimeter_positive) ... ok
+test_perimeter_square (__main__.RectangleTestCase.test_perimeter_square) ... ok
+test_perimeter_zero (__main__.RectangleTestCase.test_perimeter_zero) ... ok
+test_area_float (__main__.SquareTestCase.test_area_float) ... ok
+test_area_positive (__main__.SquareTestCase.test_area_positive) ... ok
+test_area_zero (__main__.SquareTestCase.test_area_zero) ... ok
+test_perimeter_float (__main__.SquareTestCase.test_perimeter_float) ... ok
+test_perimeter_positive (__main__.SquareTestCase.test_perimeter_positive) ... ok
+test_perimeter_zero (__main__.SquareTestCase.test_perimeter_zero) ... ok
+test_area_float (__main__.TriangleTestCase.test_area_float) ... ok
+test_area_positive (__main__.TriangleTestCase.test_area_positive) ... ok
+test_area_zero (__main__.TriangleTestCase.test_area_zero) ... ok
+test_perimeter_float (__main__.TriangleTestCase.test_perimeter_float) ... ok
+test_perimeter_positive (__main__.TriangleTestCase.test_perimeter_positive) ... ok
+test_perimeter_zero (__main__.TriangleTestCase.test_perimeter_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.011s
+
+OK
